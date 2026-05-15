@@ -1,0 +1,44 @@
+@keyframes fondodebikinni{
+    from{
+        background-position: 70000%;
+    }
+    to{
+        background-position: 0%;
+
+    }
+}
+
+#paisatge{
+position: absolute;
+background-image:url('./bob.webp') ;
+height: 100%;
+width: 100%;
+animation: fondodebikinni 120s infinite linear;
+}
+
+
+
+.vini{
+    background-image: url('./patrici.png');
+    height: 214px;
+    width: 133px;
+    position: absolute;
+    bottom: 0;
+}
+
+.balonPlaya{
+    background-image: url('./imagen-1265_.png');
+    height: 164px;
+    width: 160px;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+.espátula{
+     background-image: url('./espátula.png');
+    height: 164px;
+    width: 160px;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
